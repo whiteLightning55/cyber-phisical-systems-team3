@@ -1,0 +1,17 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2026-12-03-12-23-31-780271-device45-93539
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [sllidar_node-1]: process started with pid [93543]
+[INFO] [static_transform_publisher-2]: process started with pid [93544]
+[INFO] [python3-3]: process started with pid [93545]
+[static_transform_publisher-2] [WARN] [1796300611.911496462] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-2] [INFO] [1796300611.938790400] [static_transform_publisher_SdQw3NYCD7Fxc47w]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.100000', '0.000000', '0.150000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '1.000000', '0.000001')
+[static_transform_publisher-2] from 'base_link' to 'laser'
+[sllidar_node-1] [INFO] [1796300611.938880918] [sllidar_node]: SLLidar running on ROS2 package SLLidar.ROS2 SDK Version:1.0.1, SLLIDAR SDK Version:2.1.0
+[sllidar_node-1] [INFO] [1796300612.467862056] [sllidar_node]: SLLidar S/N: 6EABFC8DC4E09DCBB7949EF9ED0D547E
+[sllidar_node-1] [INFO] [1796300612.467965386] [sllidar_node]: Firmware Ver: 1.02
+[sllidar_node-1] [INFO] [1796300612.467984396] [sllidar_node]: Hardware Rev: 18
+[sllidar_node-1] [INFO] [1796300612.471003619] [sllidar_node]: SLLidar health status : 0
+[sllidar_node-1] [INFO] [1796300612.471075804] [sllidar_node]: SLLidar health status : OK.
+[sllidar_node-1] [INFO] [1796300612.774006425] [sllidar_node]: current scan mode: Standard, sample rate: 5 Khz, max_distance: 16.0 m, scan frequency:10.0 Hz, 

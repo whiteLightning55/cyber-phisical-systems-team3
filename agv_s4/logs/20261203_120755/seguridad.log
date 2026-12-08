@@ -1,0 +1,185 @@
+[INFO] [1796299683.544367462] [lidar_safety]: Supervisor LiDAR iniciado en STOP
+[INFO] [1796299683.627114591] [lidar_safety]: STOP | Distancia: 0.0 cm | Scan age: inf s
+[INFO] [1796299684.131062423] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.059 s
+[INFO] [1796299684.731441007] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.075 s
+[INFO] [1796299685.231460303] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.051 s
+[INFO] [1796299685.830805087] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.034 s
+[INFO] [1796299686.330653638] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.038 s
+[INFO] [1796299686.930862552] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.045 s
+[INFO] [1796299687.430987173] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.045 s
+[INFO] [1796299687.931312569] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.041 s
+[INFO] [1796299688.531363326] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.040 s
+[INFO] [1796299689.131116061] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.042 s
+[INFO] [1796299689.631323251] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.044 s
+[INFO] [1796299690.231303720] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.044 s
+[INFO] [1796299690.731438187] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.044 s
+[INFO] [1796299691.330821928] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.043 s
+[INFO] [1796299691.930801585] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.046 s
+[INFO] [1796299692.430886129] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.047 s
+[INFO] [1796299693.031397683] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.046 s
+[INFO] [1796299693.630749295] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.049 s
+[INFO] [1796299694.230743543] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.048 s
+[INFO] [1796299694.830572002] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.048 s
+[INFO] [1796299695.331051494] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.047 s
+[INFO] [1796299695.929817820] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.048 s
+[INFO] [1796299696.433652955] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.050 s
+[INFO] [1796299696.931613414] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.053 s
+[INFO] [1796299697.531410413] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.050 s
+[INFO] [1796299698.031531177] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.049 s
+[INFO] [1796299698.531452242] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.050 s
+[INFO] [1796299699.031446847] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.051 s
+[INFO] [1796299699.631334639] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.052 s
+[INFO] [1796299700.131647813] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.052 s
+[INFO] [1796299700.731128199] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.053 s
+[INFO] [1796299701.231132454] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.056 s
+[INFO] [1796299701.831041251] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.056 s
+[INFO] [1796299702.331108038] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.055 s
+[INFO] [1796299702.831201852] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.053 s
+[INFO] [1796299703.431090825] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.053 s
+[INFO] [1796299703.931720810] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.056 s
+[INFO] [1796299704.431828449] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.060 s
+[INFO] [1796299705.031373238] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.058 s
+[INFO] [1796299705.630678796] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.058 s
+[INFO] [1796299706.133367038] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.058 s
+[INFO] [1796299706.731704160] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.061 s
+[INFO] [1796299707.331658583] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.059 s
+[INFO] [1796299707.931357691] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.059 s
+[INFO] [1796299708.431457456] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.059 s
+[INFO] [1796299708.931480294] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.061 s
+[INFO] [1796299709.531184211] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.064 s
+[INFO] [1796299710.031705408] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.061 s
+[INFO] [1796299710.631200351] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.061 s
+[INFO] [1796299711.231051478] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.063 s
+[INFO] [1796299711.831403780] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.063 s
+[INFO] [1796299712.428075260] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.068 s
+[INFO] [1796299712.931288910] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.065 s
+[INFO] [1796299713.431557295] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.068 s
+[INFO] [1796299714.031470560] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.069 s
+[INFO] [1796299714.630972305] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.071 s
+[INFO] [1796299715.131308063] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.068 s
+[INFO] [1796299715.631491939] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.068 s
+[INFO] [1796299716.131397639] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.067 s
+[INFO] [1796299716.731540742] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.067 s
+[INFO] [1796299717.331530348] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.068 s
+[INFO] [1796299717.931502343] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.071 s
+[INFO] [1796299718.531425417] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.071 s
+[INFO] [1796299719.031439354] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.073 s
+[INFO] [1796299719.531393331] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.071 s
+[INFO] [1796299720.131481586] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.071 s
+[INFO] [1796299720.731362592] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.071 s
+[INFO] [1796299721.330827190] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.072 s
+[INFO] [1796299721.831322637] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.072 s
+[INFO] [1796299722.431495689] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.075 s
+[INFO] [1796299722.931486652] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.073 s
+[INFO] [1796299723.531415263] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.071 s
+[INFO] [1796299724.031998385] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.072 s
+[INFO] [1796299724.629888633] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.077 s
+[INFO] [1796299725.231419110] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.075 s
+[INFO] [1796299725.731520339] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.078 s
+[INFO] [1796299726.331460777] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.076 s
+[INFO] [1796299726.831543086] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.076 s
+[INFO] [1796299727.430688260] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.075 s
+[INFO] [1796299727.931525694] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.079 s
+[INFO] [1796299728.431330274] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.080 s
+[INFO] [1796299728.931514166] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.082 s
+[INFO] [1796299729.530782372] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.082 s
+[INFO] [1796299730.031475977] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.080 s
+[INFO] [1796299730.630789268] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.080 s
+[INFO] [1796299731.131372910] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.081 s
+[INFO] [1796299731.631535978] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.082 s
+[INFO] [1796299732.231554906] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.085 s
+[INFO] [1796299732.831465701] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.085 s
+[INFO] [1796299733.430752695] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.079 s
+[INFO] [1796299733.931520408] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.084 s
+[INFO] [1796299734.531237216] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.086 s
+[INFO] [1796299735.031440604] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.086 s
+[INFO] [1796299735.631352909] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.089 s
+[INFO] [1796299736.131438001] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.087 s
+[INFO] [1796299736.631447770] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.084 s
+[INFO] [1796299737.131452485] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.084 s
+[INFO] [1796299737.729767811] [lidar_safety]: FREE | Distancia: 40.5 cm | Scan age: 0.085 s
+[INFO] [1796299738.331407432] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.089 s
+[INFO] [1796299738.930093097] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.091 s
+[INFO] [1796299739.431306603] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.089 s
+[INFO] [1796299739.931473930] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.090 s
+[INFO] [1796299740.431745515] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.092 s
+[INFO] [1796299741.030814262] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.092 s
+[INFO] [1796299741.531383845] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.094 s
+[INFO] [1796299742.031626194] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.093 s
+[INFO] [1796299742.630873029] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.091 s
+[INFO] [1796299743.131583424] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.095 s
+[INFO] [1796299743.731513093] [lidar_safety]: FREE | Distancia: 40.5 cm | Scan age: 0.095 s
+[INFO] [1796299744.231513173] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.096 s
+[INFO] [1796299744.831764381] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.093 s
+[INFO] [1796299745.331528303] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.091 s
+[INFO] [1796299745.831713619] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.094 s
+[INFO] [1796299746.431064660] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.095 s
+[INFO] [1796299746.934886550] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.002 s
+[INFO] [1796299747.530720460] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.093 s
+[INFO] [1796299748.031604794] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.094 s
+[INFO] [1796299748.631364382] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.095 s
+[INFO] [1796299749.131748762] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.096 s
+[INFO] [1796299749.731647392] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.097 s
+[INFO] [1796299750.332795674] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.002 s
+[INFO] [1796299750.931688216] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.004 s
+[INFO] [1796299751.530709438] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.004 s
+[INFO] [1796299752.031363357] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.002 s
+[INFO] [1796299752.534446012] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.002 s
+[INFO] [1796299753.133872828] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.002 s
+[INFO] [1796299753.634257611] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.002 s
+[INFO] [1796299754.230882333] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.002 s
+[INFO] [1796299754.831010511] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.002 s
+[INFO] [1796299755.430568897] [lidar_safety]: FREE | Distancia: 40.2 cm | Scan age: 0.006 s
+[INFO] [1796299756.030605757] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.005 s
+[INFO] [1796299756.531061955] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.009 s
+[INFO] [1796299757.130829792] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.008 s
+[INFO] [1796299757.730754747] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.009 s
+[INFO] [1796299758.230856714] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.009 s
+[INFO] [1796299758.830339111] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.011 s
+[INFO] [1796299759.330734596] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.009 s
+[INFO] [1796299759.830767950] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.008 s
+[INFO] [1796299760.430867544] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.009 s
+[INFO] [1796299761.030827605] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.013 s
+[INFO] [1796299761.531189882] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.010 s
+[INFO] [1796299762.130943627] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.009 s
+[INFO] [1796299762.630835640] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.010 s
+[INFO] [1796299763.130883272] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.010 s
+[INFO] [1796299763.730953282] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.012 s
+[INFO] [1796299764.230844755] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.013 s
+[INFO] [1796299764.730840541] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.016 s
+[INFO] [1796299765.330871881] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.016 s
+[INFO] [1796299765.930816601] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.012 s
+[INFO] [1796299766.530375378] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.014 s
+[INFO] [1796299767.131440001] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.020 s
+[INFO] [1796299767.730830847] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.016 s
+[INFO] [1796299768.330662872] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.014 s
+[INFO] [1796299768.930764988] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.015 s
+[INFO] [1796299769.530562981] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.022 s
+[INFO] [1796299770.030888275] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.017 s
+[INFO] [1796299770.630880518] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.018 s
+[INFO] [1796299771.131861146] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.020 s
+[INFO] [1796299771.730866154] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.020 s
+[INFO] [1796299772.331057065] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.021 s
+[INFO] [1796299772.930979068] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.022 s
+[INFO] [1796299773.430851040] [lidar_safety]: FREE | Distancia: 40.4 cm | Scan age: 0.022 s
+[INFO] [1796299774.030998803] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.019 s
+[INFO] [1796299774.630810621] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.019 s
+[INFO] [1796299775.131423756] [lidar_safety]: FREE | Distancia: 40.3 cm | Scan age: 0.023 s
+Traceback (most recent call last):
+  File "/home/ubuntu/agv_s4/lidar_safety.py", line 196, in <module>
+    main()
+  File "/home/ubuntu/agv_s4/lidar_safety.py", line 183, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

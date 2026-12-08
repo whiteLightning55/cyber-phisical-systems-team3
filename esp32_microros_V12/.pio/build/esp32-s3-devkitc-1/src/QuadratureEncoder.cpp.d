@@ -1,0 +1,32 @@
+.pio/build/esp32-s3-devkitc-1/src/QuadratureEncoder.cpp.o: \
+ src/QuadratureEncoder.cpp src/QuadratureEncoder.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/driver/include/driver/gpio.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/qio_qspi/include/sdkconfig.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_err.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_compiler.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_hw_support/include/esp_intr_alloc.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_types.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_bit_defs.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_attr.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/soc_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/brownout_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/cpu_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/i2c_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/ledc_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/mpu_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/twai_caps.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/include/soc/gpio_periph.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/io_mux_reg.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/soc.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_common/include/esp_assert.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/gpio_struct.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/gpio_reg.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/gpio_sig_map.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/hal/include/hal/gpio_types.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_rom/include/esp32s3/rom/gpio.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_timer/include/esp_timer.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/log/include/esp_log.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_rom/include/esp_rom_sys.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/reset_reasons.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_rom/include/esp32s3/rom/ets_sys.h \
+ /home/ubuntu/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/log/include/esp_log_internal.h
